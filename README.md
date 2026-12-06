@@ -9,6 +9,16 @@ A clean, modern, and high-contrast dark theme with vibrant warm orange accents f
 
 ---
 
+## Preview
+
+![Dark Orange Dashboard Overview](https://raw.githubusercontent.com/sajiko5821/Dark-Orange/main/screenshots/dashboard.png)
+
+| Controls & Dialogs | Energy Dashboard |
+| :---: | :---: |
+| ![Controls and More-Info Dialog](https://raw.githubusercontent.com/sajiko5821/Dark-Orange/main/screenshots/dialogs.png) | ![Energy Dashboard](https://raw.githubusercontent.com/sajiko5821/Dark-Orange/main/screenshots/energy.png) |
+
+---
+
 ## Features
 
 -  **Balanced Dark Tones**: Built on deep charcoal and soft gray surfaces (`#26282D` & `#2E3035`), paired with a signature warm orange accent (`#E06242`).
